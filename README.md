@@ -7,10 +7,10 @@
 
 ## NASA Science
 
-30th November 2026
+1st December 2026
 
 ### Explanation: 
 
-Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster, which is far in the distance. The technical term for the event is a conjunction, and the Moon is famous for its passings near all planets and several well-known bright stars. The Moon's tilted and precessing orbit makes occultations -- when it passes directly in front of part of the Seven Sisters star cluster -- bunchy, with the current epoch starting in 2023 and continuing monthly until 2029. After that, though, the next occultation won't occur until 2042. Taken from Dhaka, Bangladesh, last week, the featured image is a composite where previous exposures of the Pleiades taken nearby were digitally added to bring up the star cluster's iconic blue glow. The full Moon captured, known in some cultures as a Beaver Moon, was slightly closer than usual, causing its larger-than-usual appearance known as a supermoon.Tomorrow's picture: open space						
+What happens to a small asteroid if you crash something into it? That is what NASA's DART mission found out in 2022 when visiting the asteroid pair of Didymos and its target moonlet Dimorphos. The goal was planetary defense -- to see if a potentially hazardous asteroid could be effectively deflected. Humanity learned that, indeed, sometimes it can. To find out more details of what happened, though, ESA launched the Hera mission, which arrived in late October to image the asteroid pair. In the featured Hera image, the larger Didymos looks just like it used to -- but impacted Dimorphos, on the upper left, does not. Close inspection shows that smaller Dimorphos now has a new flattened region roughly the size of a stadium. This region will be closely studied to see how future Earth-defense impactors might be even better designed.Tomorrow's picture: a bell						
 
-> _Last Updated: 11/30/2026, 12:07:57 PM (in GMT)_
+> _Last Updated: 12/1/2026, 7:48:02 PM (in GMT)_
